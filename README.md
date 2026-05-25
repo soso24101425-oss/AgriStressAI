@@ -225,7 +225,7 @@ npm run dev
 
 Full academic report available here:
 
-[View Final Report](./docs/Final_Report.pdf)
+[View Final Report](./docs/Report.pdf)
 
 ---
 
